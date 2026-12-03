@@ -39,6 +39,7 @@ If TreeDozer saves you some time, you can buy me a coffee: https://ko-fi.com/zak
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="" />
 	<!--External link, can be set multiple times-->
+	<ExternalLink Type="github" Url="https://github.com/zakkarija/TreeDozer" />
 	<ExternalLink Type="kofi" Url="https://ko-fi.com/zakkarija" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
