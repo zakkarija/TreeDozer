@@ -42,11 +42,11 @@ If TreeDozer saves you some time, you can buy me a coffee: https://ko-fi.com/zak
 	<ExternalLink Type="github" Url="https://github.com/zakkarija/TreeDozer" />
 	<ExternalLink Type="kofi" Url="https://ko-fi.com/zakkarija" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.0.0" />
+	<ModVersion Value="1.0.1" />
 	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.*" />
+	<GameVersion Value="1.7.*" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
-	<ChangeLog Value="Initial release." />
+	<ChangeLog Value="Tested and rebuilt for game version 1.7. Source code is now on GitHub." />
 	<!--Supported values Public, Private, Unlisted-->
 	<AccessLevel Value="Public" />
 </Publish>
