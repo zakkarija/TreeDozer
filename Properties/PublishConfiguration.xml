@@ -1,0 +1,51 @@
+<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="165916" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="TreeDozer" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Like the vanilla tree brush, but it removes every tree species at once." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<LongDescription>
+**Tired of hand-picking trees one by one to clear an area?**
+**Love the vanilla tree brush's remove mode, but wish it didn't only remove the species you've selected?**
+
+That was my main frustration, so I built TreeDozer. It's the vanilla remove brush without the species filter: **every tree under the brush disappears, whatever type it is.**
+
+## How to use
+Everything is in the bulldozer's tool options panel. No shortcuts to remember.
+- Select the **bulldozer** and click the **TreeDozer** (tree) button in its panel.
+- **Hold left click and drag** to remove every tree inside the green circle.
+- Make the brush bigger or smaller with the **arrow buttons** right below it (2 m to 200 m).
+- Click the tree button again, or pick another tool, to stop.
+
+**Prefer the keyboard?** **Shift + T** turns TreeDozer on or off, and **=** / **-** change the brush size. You can rebind all of them in the mod options.
+
+## Options
+- **Brush radius**: the default brush size.
+- **Also remove trees that belong to buildings**: off by default, so trees that are part of buildings, parks and other assets are left alone. If you turn it on, those buildings may regrow their trees.
+
+## Good to know
+- **Doesn't require Better Bulldozer**, but works fine alongside it.
+- **Actively maintained.** I'll keep TreeDozer updated for future game patches. If something stops working after an update, leave a comment and I'll get it fixed quickly.
+
+## Support
+If TreeDozer saves you some time, you can buy me a coffee: https://ko-fi.com/zakkarija
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<!--<Screenshot Value="Properties/Screenshot1.png" />-->
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--External link, can be set multiple times-->
+	<ExternalLink Type="kofi" Url="https://ko-fi.com/zakkarija" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.6.*" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog Value="Initial release." />
+	<!--Supported values Public, Private, Unlisted-->
+	<AccessLevel Value="Public" />
+</Publish>

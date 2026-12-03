@@ -1,0 +1,7 @@
+bin/
+obj/
+Library/
+.vs/
+*.user
+UI/node_modules/
+UI/build/
